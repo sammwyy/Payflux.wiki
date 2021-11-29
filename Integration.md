@@ -1,4 +1,3 @@
-# Integrations
 Integrations are the payment methods that will be used when making a purchase.
 
 ## PayPal Integration
