@@ -15,6 +15,7 @@ When making a transaction, the items must have the following format:
   // Quantity of the same item to buy
   "quantity": Number
 }
+```
 
 ## Payment Scheme
 When creating a new payment order, the following scheme must be followed:
@@ -36,6 +37,7 @@ When creating a new payment order, the following scheme must be followed:
 ```
 
 ## Create payment
+
 When creating a purchase it will return an object similar to the payment schema with the exception that now we will have 3 new values (status, id and link)
 ```js
 const payment = await payflux.createPayment({...payment scheme});
